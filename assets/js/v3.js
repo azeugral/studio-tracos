@@ -115,7 +115,7 @@
   const cont = $('[data-cont]'), contB = $('[data-cont-barra]');
   const vCat = $('[data-v-cat]'), vFala = $('[data-v-fala]');
   let lista = OBRAS, atual = 0, cartas = [];
-  const asas = '<span class="selo" aria-hidden="true"><i></i><i></i></span>';
+  const asas = '';
   function montar() {
     trilho.innerHTML = lista.map((o, i) =>
       `<figure class="vcarta" data-i="${i}"><div class="moldura">${asas}<span class="moldura__palco"><img src="assets/obras/${o.id}-p.webp" alt="${o.t}, tatuagem ${NOMES[o.c].toLowerCase()} de Marcelo Lopes" draggable="false" decoding="async"></span><figcaption class="plaqueta">${o.t}</figcaption></div></figure>`).join('');
